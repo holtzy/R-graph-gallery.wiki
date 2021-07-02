@@ -1,0 +1,7 @@
+## Why
+The [R Graph Gallery](https://www.r-graph-gallery.com) is the home for charts made with `R`. If you're a creator of nice R charts, you should definitely share your work with the gallery. It would help the community and give great exposure to your project! (The gallery is visited thousands of times per month!)
+
+## How
+- fork the R graph gallery [repository](https://github.com/holtzy/R-graph-gallery). This repo is very badly organized, but 🤷‍♀️. Basically, one `.Rmd` file is a blogpost. It is knitted into a `.html` file that is a post of the gallery 😄 
+- copy paste the file called `blog-post-template.rmd`. Call it with a name that will become the url. Please start the name with `web-`. Try to be explicit! Something like `web-line-chart-with-this-particular-feature.rmd`
+- edit the file
