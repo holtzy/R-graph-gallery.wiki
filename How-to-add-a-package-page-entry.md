@@ -1,12 +1,57 @@
+## Introduction
+
+The R graph gallery has a section about the most used packages:
+https://r-graph-gallery.com/best-dataviz-packages.html
+
+This document explains how to add an entry to this section.
+
+
+
+## Working environment
+
 Start by forking the GitHub repository.
 
-Then copy paste the template `TODO.rmd`. The name of the new file must be the name of the package: package_name.Rmd. Example: `patchwork.rmd`
+Then copy-paste an existing package blog-post. I suggest starting from `package/patchwork.Rmd`. The name of the new file must be the name of the package: `package_name.Rmd`. Example: `ggstatsplot.rmd`
 
-Now update the template with your content.
+Let's update the template with your content.
 
+
+## BlogPost header:
+
+- `title`: written in big on top of the post
+- `logo`: name of the package. It will be linked with a `png` file of the same name
+- `descriptionMeta`: description for google, in the head of the document
+- `descriptionTop`: first sentence at the very top. Use markdown to format. Use `<br/>` to skip line for more air.
+- `documentationLink`: link toward the official doc.
+
+Note that the post always starts with 
+
+```
+```{r global options, include = FALSE}
+knitr::opts_chunk$set( warning=FALSE, message=FALSE)
+```
+
+<div class="container">
+```
+
+Do not remove this.
+
+
+## Best practice
+Titles of level 1 must be written as:
+```
+# Quick start
+***
+```
+
+Always cite the author. Find number of stars on GitHub.
+
+Respect the post structure in `patchwork.rmd`
 
 
 ## Gallery examples
+The blog post finishes by listing all the examples of the R graph gallery using the package. Adding this list with image thumbnails is hard. Here is the process:
+
 - Find all the charts in the gallery using the package. In VS code, you can open the whole folder and search for `library(package_name)` to find all the occurrences.
 
 - Let's say I found an occurence in a file called `328-hexbin-map-of-the-usa.rmd`. In the code base I can then find a code snippet that displays an image that links to this blogpost. Something that looks like:
