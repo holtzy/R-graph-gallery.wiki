@@ -1,0 +1,3 @@
+- fork the repo
+- copy paste the template:
+- update the template:
