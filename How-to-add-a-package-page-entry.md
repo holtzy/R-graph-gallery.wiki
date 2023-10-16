@@ -106,6 +106,7 @@ After:
 src="../img/graph/328-hexbin-map-of-the-usa3.png"
 ```
 
-- Minify the code with http://kangax.github.io/html-minifier/
+
+- Minify the code with: http://kangax.github.io/html-minifier/
 
 Always open your newly created file in your browser. For instance, read `file:///Users/holtzy/Desktop/R-graph-gallery/package/patchwork.html` to check that it looks good.
