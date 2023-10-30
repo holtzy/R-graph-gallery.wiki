@@ -22,7 +22,7 @@ Let's update the template with your content.
 - `logo`: name of the package. It will be linked with a `png` file of the same name
 - `descriptionMeta`: description for google, in the head of the document
 - `descriptionTop`: first sentence at the very top. Use markdown to format. Use `<br/>` to skip line for more air.
-- `documentationLink`: link toward the official doc.
+- `documentationLink`: link toward the official doc. _do not include `https://` in link_
 
 Note that the post always starts with 
 
