@@ -110,3 +110,17 @@ src="../img/graph/328-hexbin-map-of-the-usa3.png"
 - Minify the code with: http://kangax.github.io/html-minifier/
 
 Always open your newly created file in your browser. For instance, read `file:///Users/holtzy/Desktop/R-graph-gallery/package/patchwork.html` to check that it looks good.
+
+## Make the package listed
+There is a file called `best-dataviz-packages.html` that lists all the package posts in the gallery. We need to list the package you just wrote about. To do so, add a section that looks like:
+
+```
+          <a href="./package/gghighlight.html" class="col-4 col-md-2">
+            <div class="package-page-hex">
+              <div class="package-page-hex-background">
+                <img src="img/r-package-img/gghighlight.png" />
+              </div>
+            </div>
+            <p>gghighlight</p>
+          </a>
+```
